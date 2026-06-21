@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Landing Page Premium</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* HEADER */
+header{
+    padding:25px 0;
+    position:sticky;
+    top:0;
+    backdrop-filter:blur(10px);
+    background:rgba(15,23,42,.85);
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+}
+
+.btn{
+    background:#38bdf8;
+    color:#fff;
+    padding:12px 24px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* HERO */
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.hero h1{
+    font-size:60px;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    color:#cbd5e1;
+    margin-bottom:30px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.btn-secondary{
+    border:1px solid #38bdf8;
+    color:#38bdf8;
+    padding:12px 24px;
+    border-radius:10px;
+    text-decoration:none;
+}
+
+.hero-image{
+    text-align:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:500px;
+}
+
+/* FEATURES */
+.features{
+    padding:100px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:42px;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+/* STATS */
+.stats{
+    padding:80px 0;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    text-align:center;
+}
+
+.stats h3{
+    font-size:42px;
+    color:#38bdf8;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+    padding:100px 0;
+}
+
+.testimonial-box{
+    background:#1e293b;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+}
+
+.testimonial p{
+    font-size:20px;
+    line-height:1.7;
+}
+
+/* CTA */
+.cta{
+    padding:100px 0;
+}
+
+.cta-box{
+    background:linear-gradient(135deg,#0ea5e9,#2563eb);
+    padding:60px;
+    text-align:center;
+    border-radius:25px;
+}
+
+.cta h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+/* FOOTER */
+footer{
+    background:#020617;
+    padding:40px 0;
+    text-align:center;
+    color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.hero-grid,
+.feature-grid,
+.stats-grid{
+    grid-template-columns:1fr;
+}
+
+.hero h1{
+    font-size:42px;
+}
+
+.menu{
+    display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">SIDIKBANK</div>
+
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">Features</a>
+<a href="#">Pricing</a>
+<a href="#">Contact</a>
+</div>
+
+<a href="#" class="btn">Get Started</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+
+<div class="hero-grid">
+
+<div>
+<h1>Bangun Bisnis Digital Lebih Cepat</h1>
+
+<p>
+Solusi modern untuk meningkatkan penjualan,
+otomatisasi bisnis, dan mempercepat pertumbuhan
+perusahaan Anda.
+</p>
+
+<div class="hero-buttons">
+<a href="#" class="btn">Mulai Sekarang</a>
+<a href="#" class="btn-secondary">Pelajari Lagi</a>
+</div>
+</div>
+
+<div class="hero-image">
+<img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=1000" alt="">
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="features">
+<div class="container">
+
+<div class="section-title">
+<h2>Kenapa Memilih Kami?</h2>
+</div>
+
+<div class="feature-grid">
+
+<div class="card">
+<h3>⚡ Cepat</h3>
+<p>Performa tinggi dan loading super cepat.</p>
+</div>
+
+<div class="card">
+<h3>🔒 Aman</h3>
+<p>Keamanan tingkat enterprise untuk data Anda.</p>
+</div>
+
+<div class="card">
+<h3>📈 Skalabel</h3>
+<p>Mudah berkembang mengikuti pertumbuhan bisnis.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="stats">
+<div class="container">
+
+<div class="stats-grid">
+
+<div>
+<h3>10K+</h3>
+<p>Clients</p>
+</div>
+
+<div>
+<h3>99%</h3>
+<p>Uptime</p>
+</div>
+
+<div>
+<h3>24/7</h3>
+<p>Support</p>
+</div>
+
+<div>
+<h3>150+</h3>
+<p>Projects</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section class="testimonial">
+
+<div class="container">
+
+<div class="testimonial-box">
+
+<p>
+"Platform ini membantu bisnis kami tumbuh lebih cepat
+dan meningkatkan konversi hingga 300%."
+</p>
+
+<h4>- Client Happy</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<div class="container">
+
+<div class="cta-box">
+
+<h2>Siap Mengembangkan Bisnis Anda?</h2>
+
+<p>
+Mulai sekarang dan rasakan perbedaannya.
+</p>
+
+<br>
+
+<a href="#" class="btn">Daftar Gratis</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<div class="container">
+© 2025 SIDIKBANK. All Rights Reserved.
+</div>
+</footer>
+
+</body>
+</html>
+```
